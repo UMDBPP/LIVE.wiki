@@ -6,4 +6,4 @@ Print bottom/top cap, picam holder, and spine with our black PETG as instructed 
 * Cut 4 carbon fiber rods to 16.2cm each
 * Insert process for fabricating our outer lexan cylindrical structure here
 
-**feel free to change/add in anything I am missing, this is just a starting point**
+**feel free to change/add in all the stuff that's missing, this is just a starting point**
