@@ -2,10 +2,6 @@
 
 Print bottom cap, top cap, PiCam holder, and spine with our black PETG. The .stl files and .gcode are located [here](https://drive.google.com/drive/folders/1a3Pt8qg9VKyRBnuENyWRZxo-WCTLhuuY?usp=sharing)
 
-
-***
-
-
 2. Exoskeleton (made up of carbon fiber rods and lexan)
 
 To fabricate carbon fiber rods:
