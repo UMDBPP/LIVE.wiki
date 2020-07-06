@@ -1,9 +1,20 @@
 1. 3D printing
 
-Print bottom/top cap, picam holder, and spine with our black PETG as instructed [here](https://drive.google.com/drive/folders/1a3Pt8qg9VKyRBnuENyWRZxo-WCTLhuuY?usp=sharing)
+Print bottom cap, top cap, PiCam holder, and spine with our black PETG. The .stl files and .gcode are located [here](https://drive.google.com/drive/folders/1a3Pt8qg9VKyRBnuENyWRZxo-WCTLhuuY?usp=sharing)
+
+
+***
+
 
 2. Exoskeleton (made up of carbon fiber rods and lexan)
-* Cut 4 carbon fiber rods to 16.2cm each
-* Insert process for fabricating our outer lexan cylindrical structure here
 
-**feel free to change/add in all the stuff that's missing, this is just a starting point**
+To fabricate carbon fiber rods:
+* cut 4 wooden rods to 16.2cm each
+* once the rest of the structure is verified, cut 4 carbon fiber rods to 16.2cm each (there is not much spare)
+
+To fabricate lexan:
+* cut lexan test piece, apply heat with blow dryer, and test molding/melting/clamping/epoxy capabilities of lexan with PETG test piece
+* 3D print PETG cylindrical mold with _____cm diameter
+* apply heat to lexan with blow dryer and mold around PETG cylinder
+* clamp lexan around PETG cylinder to bend into cylindrical shape
+* weld together both ends of the cylinder with epoxy
