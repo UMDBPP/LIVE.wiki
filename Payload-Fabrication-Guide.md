@@ -9,6 +9,7 @@ To fabricate carbon fiber rods:
 * once the rest of the structure is verified, cut 4 carbon fiber rods to 16.2cm each (there is not much spare)
 
 To fabricate lexan:
+* 3D print PETG test piece
 * cut lexan test piece, apply heat with blow dryer, and test molding/melting/clamping/epoxy capabilities of lexan with PETG test piece
 * 3D print PETG cylindrical mold with _____cm diameter
 * apply heat to lexan with blow dryer and mold around PETG cylinder
