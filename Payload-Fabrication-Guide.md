@@ -12,6 +12,6 @@ To fabricate lexan:
 * 3D print PETG test piece
 * cut lexan test piece, apply heat with blow dryer, and test molding/melting/clamping/epoxy capabilities of lexan with PETG test piece
 * 3D print PETG cylindrical mold with _____cm diameter
-* apply heat to lexan with blow dryer and mold around PETG cylinder
+* apply heat to lexan with blow dryer and mold around PETG cylinder (tolerances for lexan cylinder??)
 * clamp lexan around PETG cylinder to bend into cylindrical shape
 * weld together both ends of the cylinder with epoxy
