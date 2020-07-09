@@ -11,7 +11,7 @@ To fabricate carbon fiber rods:
 To fabricate lexan:
 * 3D print PETG test piece
 * cut lexan test piece, apply heat with blow dryer, and test molding/melting/clamping/epoxy capabilities of lexan with PETG test piece
-* 3D print PETG cylindrical mold with 13.0 cm inner diameter
+* The Lexan has a 13cm inner diameter (and 1.5875cm thickness). Therefore, the 3D printed PETG cylindrical mold will have a 13.0 cm outer diameter.
 * apply heat to lexan with blow dryer and mold around PETG cylinder (tolerances for lexan cylinder??)
 * clamp lexan around PETG cylinder to bend into cylindrical shape
 * weld together both ends of the cylinder with epoxy
