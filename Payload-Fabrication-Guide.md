@@ -11,5 +11,5 @@ To fabricate carbon fiber rods:
 To fabricate lexan:
 * 3D print PETG cylindrical mold (the lexan has a 13cm inner diameter, so the PETG cylindrical mold has a 13.0 cm outer diameter)
 * cut flight lexan to 40.8cm length and 15.9cm height
-* apply heat with heat gun and mold to PETG cylindrical mold, holding in place with clamps (put cloth between clamp and lexan to avoid scuffing)
+* apply heat to lexan with heat gun and mold to PETG cylindrical mold, holding in place with clamps (put cloth between clamp and lexan to avoid scuffing)
 * weld together both ends of the cylinder with super glue at seam and supplement with rectangular PETG piece for extra support
