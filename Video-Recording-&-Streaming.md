@@ -11,7 +11,7 @@
      window.
 > 6. Compile all of the code in the repository by typing `./buildme` in the terminal window.
 > 7. When all of the code finishes compiling, type raspivid in the terminal window. You can now see that under the list of commands, 
-     there is an additional command '-send' which is not native to the default raspivid application that comes pre-installed on the Pi.
+     there is an additional command "-send" which is not native to the default raspivid application that comes pre-installed on the Pi.
 
 **Video Streaming:**
 * VLC media player must be installed on the Pi, as it is the application through which the h264 raw video feed will be piped. The VLC media player will turn this video feed into an RTSP stream, which can be viewed via the VLC media player on other devices.
