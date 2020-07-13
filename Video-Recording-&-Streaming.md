@@ -2,7 +2,7 @@
 * To capture the video feed on the Raspberry Pi camera module, we modified to source code of the native raspivid application in order to allow us to simultaneously stream the video feed and save it as segmented clips. 
 * For our purposes, the modified version of the raspivid application and all the other dependent applications must be downloaded.
 * Preliminary Steps: 
-        1. Download VLC on the Raspberry Pi by typing sudo apt-get install vlc in the terminal.
+> 1. Download VLC on the Raspberry Pi by typing sudo apt-get install vlc in the terminal.
         2. Download github on the Raspberry Pi by typing sudo apt-get install git in the terminal.
         3. Once github has finished downloading, clone the UMDBPP/userland repository containing the modified source code of the raspivid 
            application by typing git clone https://github.com/UMDBPP/userland.git in the terminal.
