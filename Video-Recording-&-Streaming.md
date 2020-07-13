@@ -3,7 +3,7 @@
 * For our purposes, the modified version of the raspivid application and all the other dependent applications must be downloaded.
 * Preliminary Steps: 
 > 1. Download VLC on the Raspberry Pi by typing sudo apt-get install vlc in the terminal.
-        2. Download github on the Raspberry Pi by typing sudo apt-get install git in the terminal.
+  2. Download github on the Raspberry Pi by typing sudo apt-get install git in the terminal.
         3. Once github has finished downloading, clone the UMDBPP/userland repository containing the modified source code of the raspivid 
            application by typing git clone https://github.com/UMDBPP/userland.git in the terminal.
         4. When the repository is successfully cloned on the Pi, navigate to the userland directory by typing cd userland in the terminal 
