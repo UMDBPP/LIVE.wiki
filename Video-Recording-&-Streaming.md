@@ -15,8 +15,8 @@
 
 **Video Streaming:**
 * VLC media player must be installed on the Pi, as it is the application through which the h264 raw video feed will be piped. The VLC media player will turn this video feed into an RTSP stream, which can be viewed via the VLC media player on other devices.
-        * If not already downloaded, the VLC media player can be installed on the Pi by typing sudo apt-get install vlc in the terminal 
-          window. 
+     * If not already downloaded, the VLC media player can be installed on the Pi by typing sudo apt-get install vlc in the terminal 
+       window. 
 
 Notes from Natalie subsystem checkout:
 * as best practice, run `sudo apt-get update` and `sudo apt-get upgrade` as first step
