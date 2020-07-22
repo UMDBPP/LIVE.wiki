@@ -1,4 +1,4 @@
-**Video Recording Setup:**
+**Video Recording and Streaming Setup:**
 * To capture the video feed on the Raspberry Pi camera module, we modified to source code of the native raspivid application in order to allow us to simultaneously stream the video feed and save it as segmented clips. 
 * For our purposes, the modified version of the raspivid application and all the other dependent applications must be downloaded.
 * Preliminary Steps: 
@@ -16,13 +16,17 @@
         there is an additional command "-send" which is not native to the default raspivid application that comes pre-installed on the Pi.
      9. To verify that the application works and that the Pi Camera Module is connected properly, run `raspivid -t 0` in the terminal. A 
         window should pop up, displaying video feed from the Pi Camera Module. To exit this window, press Ctrl + C on the keyboard.
-
-**Video Streaming Setup:**
 * VLC media player must be installed on the Pi, as it is the application through which the h264 raw video feed will be piped. The VLC media player will turn this video feed into an RTSP stream, which can be viewed via the VLC media player on other devices.
      * If not already downloaded, the VLC media player can be installed on the Pi by typing sudo apt-get install vlc in the terminal 
        window. 
      * The VLC media player should also be downloaded on another computer, from which you would like to also watch the video stream. The 
        application can be downloaded from the internet.
+* Once everything is setup, run the video streaming and recording script for the modified raspivid application, which can be found here: 
+  https://github.com/UMDBPP/LIVE/blob/video_recording/PiVideo/modified_raspivid_script.bash
+* If executed properly, the LIVE/segmented_videos directory will begin to populate with the segmented video clips.
+* To view the stream on another device, first make sure that it is connected to the same local network as the Raspberry Pi from which you are running the script. Open the VLC media player on this device, click on 'File', navigate to 'Open Network', and input the following url, replacing <RaspberryPi_IPaddress> with the IP address of the Raspberry Pi from which you are streaming: rtsp://<RaspberryPi_IPaddress>:2431/
+* If not already known, you can find the IP address of the Raspberry Pi by typing in `ifconfig` into the terminal window.
+
 
 Notes from Natalie subsystem checkout:
 * as best practice, run `sudo apt-get update` and `sudo apt-get upgrade` as first step
