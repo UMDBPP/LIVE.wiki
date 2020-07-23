@@ -21,6 +21,7 @@
        window. 
      * The VLC media player should also be downloaded on another computer, from which you would like to also watch the video stream. The 
        application can be downloaded from the internet.
+**Recording, Streaming, and Watching the Video:**
 * Once everything is setup, run the video streaming and recording script for the modified raspivid application, which can be found here: 
   https://github.com/UMDBPP/LIVE/blob/video_recording/PiVideo/modified_raspivid_script.bash
 * If executed properly, the LIVE/segmented_videos directory will begin to populate with the segmented video clips.
