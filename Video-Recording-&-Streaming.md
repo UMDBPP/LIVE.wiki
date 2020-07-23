@@ -27,7 +27,13 @@
   https://github.com/UMDBPP/LIVE/blob/video_recording/PiVideo/modified_raspivid_script.bash
 * If executed properly, the LIVE/segmented_videos directory will begin to populate with the segmented video clips.
 * To view the stream on another device, first make sure that it is connected to the same local network as the Raspberry Pi from which you are running the script. Open the VLC media player on this device, click on 'File', navigate to 'Open Network', and input the following url, replacing <RaspberryPi_IPaddress> with the IP address of the Raspberry Pi from which you are streaming: rtsp://<RaspberryPi_IPaddress>:2431/
+* After clicking 'Open', you will be able to access and view the video stream.
 * If not already known, you can find the IP address of the Raspberry Pi by typing in `ifconfig` into the terminal window.
+
+**Video Processing:**
+* When the script is either terminated or has finished running, the segmented video clips will need to be concatenated and converted to a readable MP4 format. This can be achieved by running the video processing script, which can be found here: https://github.com/UMDBPP/LIVE/blob/video_recording/PiVideo/video_processing.bash
+* Before the script is ran, the MP4Box application must first be downloaded on the Raspberry Pi. This can be achieved by typing `sudo apt install -y gpac` in the terminal window.
+* When running the script, it will prompt you to enter the total number of segmented video clips saved. Since the video clips will be saved in order in the LIVE/segmented_videos folder, this number can be found by scrolling to the bottom of the folder and looking at the string of numbers (excluding any leading zeros) that appear after "video" in the file name. The processed and merged video file will be saved as 'finalvideo.mp4' in the same directory.
 
 
 Notes from Natalie subsystem checkout:
