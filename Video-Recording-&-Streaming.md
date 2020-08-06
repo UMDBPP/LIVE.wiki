@@ -8,7 +8,7 @@
      4. Download cmake on the Raspberry Pi by typing `sudo apt-get install cmake` in the terminal.
      5. Once github has finished downloading, clone the UMDBPP/userland repository containing the modified source code of the raspivid 
         application by typing `git clone https://github.com/UMDBPP/userland.git` in the terminal.
-     6. When the repository is successfully cloned on the Pi, navigate to the userland directory by typing cd userland in the terminal 
+     6. When the repository is successfully cloned on the Pi, navigate to the userland directory by typing `cd userland` in the terminal 
         window.
      7. Run `git status` command in the terminal and verify you are on the devel branch. If you are not, run `git checkout devel` to switch 
         over to the devel branch.
