@@ -8,8 +8,8 @@ The second set of pre-flight tests to be performed the weekend of Friday, July 3
 
 _Note:_ All of these tests will be performed with the fully assembled payload running the alpha branch of our flight software.
 
-1. **Nominal test:** run full system test for 3 hours in nominal temperature conditions.
-1. **Thermal test:** run full system test for 3 hours in warm car.
+1. **Nominal test:** run full system test for 1 hour in nominal temperature conditions.
+1. **Thermal test:** run full system test for 1 hour in warm car.
 2. **Video streaming:** one person goes to top of parking garage and other person goes to ground floor to test video streaming with difference in altitude.
 3. **Video stabilization:** attach the swivel to the payload and hang from a clothes hanger via paracord. Evaluate stability of video stream.
 4. **Drop test:** drop the payload from 3 feet and then from 6 feet.
